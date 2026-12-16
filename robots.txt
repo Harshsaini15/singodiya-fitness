@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://harshsaini15.github.io/singodia-fitness/sitemap.xml
+Sitemap: https://harshsaini15.github.io/singodiya-fitness/sitemap.xml
