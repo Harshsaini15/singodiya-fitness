@@ -20,7 +20,7 @@ document.querySelectorAll(".arch img").forEach(img => img.addEventListener("erro
 if (CONFIG.phone) {
     const wa = $("[data-whatsapp]"),
         call = $("[data-call]");
-    wa.href = `https://wa.me/${CONFIG.phone}?text=${encodeURIComponent("Hi, I want to know about Singodia Fitness.")}`;
+    wa.href = `https://wa.me/${CONFIG.phone}?text=${encodeURIComponent("Hi, I want to know about Singodiya Fitness.")}`;
     wa.target = "_blank";
     wa.rel = "noopener";
     wa.hidden = false;
@@ -51,7 +51,7 @@ for (let i = 1; i <= CONFIG.galleryMax; i++) {
         const b = document.createElement("button");
         b.type = "button";
         b.setAttribute("aria-label", `View gym photo ${i}`);
-        b.innerHTML = `<img src="${src}" alt="Singodia Fitness gym photo ${i}" loading="lazy">`;
+        b.innerHTML = `<img src="${src}" alt="Singodiya Fitness gym photo ${i}" loading="lazy">`;
         b.onclick = () => {
             boxImg.src = src;
             box.showModal();
