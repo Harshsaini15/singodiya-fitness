@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harshsaini15.github.io/singodia-fitness/sitemap.xml
